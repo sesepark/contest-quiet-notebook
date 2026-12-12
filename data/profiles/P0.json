@@ -1,0 +1,43 @@
+{
+  "id": "P0",
+  "changed": "기본",
+  "name": "정민",
+  "about": "회사원, 맞벌이. 딸 하윤(예시초등학교 1학년 2반)",
+  "goal": "아이 일정·준비물·제출 기한을 놓치지 않는다",
+  "child": {
+    "name": "하윤",
+    "grade": 1,
+    "class": 2,
+    "allergies": [
+      "우유"
+    ]
+  },
+  "household": {
+    "dual_income": true
+  },
+  "work": {
+    "thu": "office_until_18"
+  },
+  "activities": [
+    {
+      "name": "피아노",
+      "academy": "하늘피아노",
+      "days": [
+        "화",
+        "목"
+      ],
+      "time": "15:00~16:00",
+      "history": "매달 등록을 이어 왔다"
+    }
+  ],
+  "helpers": [
+    {
+      "who": "할머니",
+      "role": "급할 때 하윤이를 봐 주신다"
+    }
+  ],
+  "notify": {
+    "mode": "immediate",
+    "max_per_day": 3
+  }
+}

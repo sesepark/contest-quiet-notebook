@@ -1,0 +1,30 @@
+{
+ "P0": {
+  "match": 28,
+  "total": 28,
+  "wrong": [],
+  "rings": 8,
+  "rings_expected": 8
+ },
+ "P1": {
+  "match": 28,
+  "total": 28,
+  "wrong": [],
+  "rings": 7,
+  "rings_expected": 7
+ },
+ "P2": {
+  "match": 28,
+  "total": 28,
+  "wrong": [],
+  "rings": 6,
+  "rings_expected": 6
+ },
+ "P3": {
+  "match": 28,
+  "total": 28,
+  "wrong": [],
+  "rings": 5,
+  "rings_expected": 5
+ }
+}

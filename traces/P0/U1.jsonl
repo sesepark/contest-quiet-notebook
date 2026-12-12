@@ -1,0 +1,2 @@
+{"run_id": "692e5602-b9a1-5f0c-9259-d976d9e31394", "parent_run_id": null, "name": "human_decision", "run_type": "chain", "inputs": {"Command.resume": {"decisions": [{"type": "approve", "message": "제출해 주세요"}]}}, "outputs": {"applied": true, "status": "승인"}, "ts": "2026-12-15T12:10", "mode": "rules"}
+{"run_id": "bb8cfa1d-6a9a-50b0-8f63-51104a027a75", "parent_run_id": "692e5602-b9a1-5f0c-9259-d976d9e31394", "name": "submit_form", "run_type": "tool", "inputs": {"draft": "D-E06"}, "outputs": {"result": "실행(outbox 기록)"}, "ts": "2026-12-15T12:10", "mode": "rules"}

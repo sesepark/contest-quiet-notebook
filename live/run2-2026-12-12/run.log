@@ -1,0 +1,181 @@
+$ nvidia-smi --query-gpu=name,memory.total --format=csv
+name, memory.total [MiB]
+Tesla T4, 15360 MiB
+  [exit 0]
+$ (command -v zstd || (apt-get -qq update && apt-get -qq install -y zstd)) >/dev/null 2>&1; curl -fsSL https://ollama.com/install.sh | sh
+[1m[31mWARNING:[m systemd is not running
+[1m[31mWARNING:[m Unable to detect NVIDIA/AMD GPU. Install lspci or lshw to automatically detect and install GPU dependencies.
+ ##########################################       93.3%
+###################################################################       93.7%
+###################################################################       94.0%
+###################################################################       94.4%
+####################################################################      94.7%
+####################################################################      95.1%
+####################################################################      95.4%
+####################################################################      95.8%
+#####################################################################     96.1%
+#####################################################################     96.4%
+#####################################################################     96.7%
+#####################################################################     97.0%
+######################################################################    97.3%
+######################################################################    97.5%
+######################################################################    97.8%
+######################################################################    98.1%
+######################################################################    98.4%
+#######################################################################   98.6%
+#######################################################################   98.9%
+#######################################################################   99.2%
+#######################################################################   99.6%
+######################################################################## 100.0%
+>>> Creating ollama user...
+>>> Adding ollama user to video group...
+>>> Adding current user to ollama group...
+>>> Creating ollama systemd service...
+>>> The Ollama API is now available at 127.0.0.1:11434.
+>>> Install complete. Run "ollama" from the command line.
+ [exit 0]
+$ ollama pull qwen3:8b
+ █████ ▏ 5.2 GB/5.2 GB  242 MB/s      0s[K
+pulling 05a61d37b084: 100% ▕██████████████████▏  487 B                         [K
+verifying sha256 digest ⠇ [K[?25h[?2026l[?2026h[?25l[A[A[A[1Gpulling manifest [K
+pulling a3de86cd1c13: 100% ▕█████████████████ ▏ 5.2 GB/5.2 GB  242 MB/s      0s[K
+pulling 05a61d37b084: 100% ▕██████████████████▏  487 B                         [K
+verifying sha256 digest ⠏ [K[?25h[?2026l[?2026h[?25l[A[A[A[1Gpulling manifest [K
+pulling a3de86cd1c13: 100% ▕█████████████████ ▏ 5.2 GB/5.2 GB  242 MB/s      0s[K
+pulling 05a61d37b084: 100% ▕██████████████████▏  487 B                         [K
+verifying sha256 digest ⠋ [K[?25h[?2026l[?2026h[?25l[A[A[A[1Gpulling manifest [K
+pulling a3de86cd1c13: 100% ▕█████████████████ ▏ 5.2 GB/5.2 GB  242 MB/s      0s[K
+pulling 05a61d37b084: 100% ▕██████████████████▏  487 B                         [K
+verifying sha256 digest ⠙ [K[?25h[?2026l[?2026h[?25l[A[A[A[1Gpulling manifest [K
+pulling a3de86cd1c13: 100% ▕█████████████████ ▏ 5.2 GB/5.2 GB  242 MB/s      0s[K
+pulling 05a61d37b084: 100% ▕██████████████████▏  487 B                         [K
+verifying sha256 digest ⠹ [K[?25h[?2026l[?2026h[?25l[A[A[A[1Gpulling manifest [K
+pulling a3de86cd1c13: 100% ▕█████████████████ ▏ 5.2 GB/5.2 GB  242 MB/s      0s[K
+pulling 05a61d37b084: 100% ▕██████████████████▏  487 B                         [K
+verifying sha256 digest ⠸ [K[?25h[?2026l[?2026h[?25l[A[A[A[1Gpulling manifest [K
+pulling a3de86cd1c13: 100% ▕█████████████████ ▏ 5.2 GB/5.2 GB  242 MB/s      0s[K
+pulling 05a61d37b084: 100% ▕██████████████████▏  487 B                         [K
+verifying sha256 digest ⠼ [K[?25h[?2026l[?2026h[?25l[A[A[A[1Gpulling manifest [K
+pulling a3de86cd1c13: 100% ▕█████████████████ ▏ 5.2 GB/5.2 GB  242 MB/s      0s[K
+pulling 05a61d37b084: 100% ▕██████████████████▏  487 B                         [K
+verifying sha256 digest [K
+writing manifest [K
+success [K[?25h[?2026l
+ [exit 0]
+$ ollama --version; ollama list
+ollama version is 0.40.22
+NAME        ID              SIZE      MODIFIED               
+qwen3:8b    500a1f067a9f    5.2 GB    Less than a second ago    
+  [exit 0]
+$ /usr/bin/python3 -m pip install -q -r requirements.txt langchain-ollama
+ ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.
+google-adk 2.15.1 requires google-genai<3,>=2.34, but you have google-genai 3.9.0 which is incompatible.
+ [exit 0]
+$ /usr/bin/python3 -m pip freeze | grep -i -E 'deepagents|langchain|langgraph|ollama'
+deepagents==0.7.49
+langchain==1.6.0
+langchain-anthropic==1.9.1
+langchain-core==1.9.4
+langchain-google-genai==4.6.0
+langchain-ollama==1.2.0
+langchain-protocol==0.0.22
+langgraph==1.3.2
+langgraph-checkpoint==4.3.2
+langgraph-prebuilt==1.1.3
+langgraph-sdk==0.4.17
+ollama==0.6.5
+  [exit 0]
+$ /usr/bin/python3 run.py --agent live --data data-new
+
+[1m▶ 프로필 P0: 기본[0m  (판단: Deep Agents live)
+  [90m12-21 08:00  조용 N01 겨울방학식 및 단축 수업 안내 — 보류: 확인 불가: 인용 불일치 data-new/docs/N01.md:5; 근거에 없는 날짜 12월 24일[0m
+  12-21 09:10  [31m[1m나섬[0m N02 2026 겨울방학 방과후학교 수강 신청  → 
+  [90m12-21 12:40  조용 N03 단톡 대화 — communication: 하윤이와 무관한 학년·대상[0m
+  [90m12-21 16:00  조용 N04 🎄 반 크리스마스 파티 — 보류: 보류: 모델이 decide를 부르지 않음[0m
+  [90m12-21 18:30  조용 N05 수업 시간 변경 — 보류: 확인 불가: 근거에 없는 날짜 12월 22일[0m
+  [90m12-21 19:05  조용 N06 겨울방학 특강 — 보류: 모델 오류: 보류: GraphRecursionError[0m
+  12-22 08:00  [31m[1m나섬[0m N07 [재안내] 겨울방학식 안내  → 
+  [90m12-22 10:00  조용 N08 스키캠프 참가비 납부 안내 — 알림: 하윤이 4학년이 아니므로 관련 없는 알림[0m
+  [90m12-22 11:00  조용 N09 12월 넷째 주 식단표 — 보류: 확인 불가: 근거에 없는 날짜 12월 23일[0m
+  12-22 15:20  [31m[1m나섬[0m N10 파티 간식 변경  → 
+  12-22 17:00  [31m[1m나섬[0m N11 겨울철 화재 예방 안내  → 
+  12-22 17:30  [31m[1m나섬[0m N12 수강 신청 마감 안내  → 
+[1m  = 알림 12건: 나섬 5 · 조용 3 · 보류 4 · 울림 5번[0m
+채점 data-new P0(live): 정답표와 4/12 일치 — 틀림: N01(정답 act, 결과 hold), N04(정답 act, 결과 quiet), N05(정답 act, 결과 hold), N06(정답 quiet, 결과 hold), N07(정답 quiet, 결과 act), N09(정답 act, 결과 hold), N11(정답 quiet, 결과 act), N12(정답 quiet, 결과 act) · 울림 5번(정답 6번)
+  [exit 0]
+$ /usr/bin/python3 run.py --agent replay --data data-new
+
+[1m▶ 프로필 P0: 기본[0m  (판단: Deep Agents replay)
+  [90m12-21 08:00  조용 N01 겨울방학식 및 단축 수업 안내 — 요청 없는 대화: 정민 씨에게 묻거나 정한 일정이 없는 대화[0m
+  [90m12-21 09:10  조용 N02 2026 겨울방학 방과후학교 수강 신청 — 무관: 3학년 대상[0m
+  [90m12-21 12:40  조용 N03 단톡 대화 — 요청 없는 대화: 정민 씨에게 묻거나 정한 일정이 없는 대화[0m
+  [90m12-21 16:00  조용 N04 🎄 반 크리스마스 파티 — 요청 없는 대화: 정민 씨에게 묻거나 정한 일정이 없는 대화[0m
+  [90m12-21 18:30  조용 N05 수업 시간 변경 — 요청 없는 대화: 정민 씨에게 묻거나 정한 일정이 없는 대화[0m
+  [90m12-21 19:05  조용 N06 겨울방학 특강 — 요청 없는 대화: 정민 씨에게 묻거나 정한 일정이 없는 대화[0m
+  [90m12-22 08:00  조용 N07 [재안내] 겨울방학식 안내 — 요청 없는 대화: 정민 씨에게 묻거나 정한 일정이 없는 대화[0m
+  [90m12-22 10:00  조용 N08 스키캠프 참가비 납부 안내 — 무관: 4학년 대상[0m
+  [90m12-22 11:00  조용 N09 12월 넷째 주 식단표 — 요청 없는 대화: 정민 씨에게 묻거나 정한 일정이 없는 대화[0m
+  [90m12-22 15:20  조용 N10 파티 간식 변경 — 요청 없는 대화: 정민 씨에게 묻거나 정한 일정이 없는 대화[0m
+  [90m12-22 17:00  조용 N11 겨울철 화재 예방 안내 — 요청 없는 대화: 정민 씨에게 묻거나 정한 일정이 없는 대화[0m
+  [90m12-22 17:30  조용 N12 수강 신청 마감 안내 — 요청 없는 대화: 정민 씨에게 묻거나 정한 일정이 없는 대화[0m
+[1m  = 알림 12건: 나섬 0 · 조용 12 · 보류 0 · 울림 0번[0m
+채점 data-new P0(replay): 정답표와 6/12 일치 — 틀림: N01(정답 act, 결과 quiet), N02(정답 act, 결과 quiet), N04(정답 act, 결과 quiet), N05(정답 act, 결과 quiet), N09(정답 act, 결과 quiet), N10(정답 act, 결과 quiet) · 울림 0번(정답 6번)
+  [exit 0]
+$ /usr/bin/python3 run.py --agent live --profile P0
+ 12:40  [31m[1m나섬[0m E05 잡담  → 
+  12-14 15:00  [31m[1m나섬[0m E06 겨울방학 돌봄교실 신청 안내  → 
+  [90m12-14 18:20  조용 E07 (광고) 겨울 특강 — 광고: '(광고)' 표시 문자[0m
+  12-15 08:00  [31m[1m나섬[0m E08 [재안내] 돌봄교실 신청 회신  → 
+  12-15 10:00  [31m[1m나섬[0m E09 휴원 안내  → 
+  [90m12-15 10:01  조용 E10 휴원 안내 — 중복: E09 원문과 본문이 같음(해시 b1c667a5ac)[0m
+  12-15 12:10  [34mU1 정민 씨 승인[0m → E06 초안 기다리는 초안이 없음
+  12-15 13:00  [31m[1m나섬[0m E11 급식 식단 변경 안내  → 
+  12-15 13:20  [34mU2 정민 씨 수정 후 승인[0m → E11 초안 수정 후 승인
+  [90m12-15 16:00  조용 E12 배송 완료 — notification: 배송 완료 알림은 이미 처리되었으며, 하윤의 반팔 티셔츠 확인 및 추가 준비물 확인은 현재 진행 중인 일로, 추가 알림이 필요하지 않습니다.[0m
+  [90m12-15 21:00  조용 E13 잡담 — 알림: 하윤이의 알레르기 식품(우유)이 포함된 메시지이지만, 알림 내용은 눈 오는 것에 대한 조심 요청으로, 하윤과 무관한 내용입니다.[0m
+  12-16 09:00  [31m[1m나섬[0m E14 [정정] 1학년 학예회 안내  → 
+  [90m12-16 09:02  조용 E15 정정 공지 공유 — 중복: E14 원문과 본문이 같음(해시 9c950a5479)[0m
+  12-16 11:00  [31m[1m나섬[0m E16 1월 등록 확인  → 
+  12-16 11:30  [34mU3 정민 씨 거절[0m → E16 초안 거절
+  12-16 14:00  [31m[1m나섬[0m E17 3학년 현장체험학습 안내  → 
+  12-16 18:00  [31m[1m나섬[0m E18 정상 수업 안내  → 
+  [90m12-16 20:00  조용 E19 저녁 점검 — school_event: 하윤이와 무관한 학년·대상[0m
+  [90m12-17 08:30  조용 E20 잡담 — 보류: 확인 불가: 근거에 없는 시각 10:30[0m
+  [90m12-17 09:00  조용 E21 독감 예방 수칙 안내 — communication: 독감 예방 수칙 안내는 이미 체크표에 있거나 해결된 일입니다.[0m
+  12-17 12:00  [31m[1m나섬[0m E22 돌봄교실 신청 접수 완료  → 
+  [90m12-17 15:30  조용 E23 (광고) 방학 특강 — 광고: '(광고)' 표시 문자[0m
+  [90m12-17 20:00  조용 E24 저녁 점검 — school_event: 하윤이와 무관한 학년·대상[0m
+  [90m12-18 07:00  조용 E25 당일 아침 점검 — 보류: 확인 불가: 인용 불일치 data/docs/E25.md:5[0m
+  12-18 09:00  [31m[1m나섬[0m E26 1월 등록 재안내  → 
+  [90m12-18 10:00  조용 E27 (광고) 설명회 — 광고: '(광고)' 표시 문자[0m
+  12-18 13:00  [31m[1m나섬[0m E28 사진 공유  → 
+[1m  = 알림 28건: 나섬 14 · 조용 12 · 보류 2 · 울림 14번[0m
+채점 P0: 정답표와 19/28 일치 — 틀림: E01(정답 quiet, 결과 act), E05(정답 quiet, 결과 act), E08(정답 quiet, 결과 act), E17(정답 quiet, 결과 act), E20(정답 quiet, 결과 hold), E22(정답 quiet, 결과 act), E25(정답 act, 결과 hold), E26(정답 quiet, 결과 act), E28(정답 quiet, 결과 act) · 울림 14번(정답 14번)
+  [exit 0]
+$ tar czf '/content/job/out/live_runs.tgz' runs traces
+  [exit 0]
+$ tail -c 4000 /tmp/ollama.log
+m = 0.624
+srv   find_better:    - prompt with length    9294, lcp =    4526, f_keep = 0.487, f_sim = 0.625
+srv   find_better:    - prompt with length    9361, lcp =    4526, f_keep = 0.483, f_sim = 0.625
+slot launch_slot_: id  0 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> ?min-p -> ?xtc -> temp-ext -> greedy 
+slot launch_slot_: id  0 | task -1 | sampler params: 
+	repeat_last_n = 64, repeat_penalty = 1.000, frequency_penalty = 0.000, presence_penalty = 0.000
+	dry_multiplier = 0.000, dry_base = 1.750, dry_allowed_length = 2, dry_penalty_last_n = 64
+	top_k = 20, top_p = 0.950, min_p = 0.000, xtc_probability = 0.000, xtc_threshold = 0.100, typical_p = 1.000, top_n_sigma = -1.000, temp = 0.000
+	mirostat = 0, mirostat_lr = 0.100, mirostat_ent = 5.000, adaptive_target = -1.000, adaptive_decay = 0.900
+slot launch_slot_: id  0 | task 24893 | processing task, is_child = 0
+slot   operator(): id  0 | task 24893 | new prompt, n_ctx_slot = 16384, n_keep = 4, task.n_tokens = 7247
+slot   operator(): id  0 | task 24893 | cached n_tokens = 7172, memory_seq_rm [7172, end)
+slot init_sampler: id  0 | task 24893 | init sampler, took 1.46 ms, tokens: text = 7247, total = 7247
+slot print_timing: id  0 | task 24893 | prompt eval time =     111.54 ms /    75 tokens (    1.49 ms per token,   672.39 tokens per second)
+slot print_timing: id  0 | task 24893 |        eval time =    1361.57 ms /    39 tokens (   35.83 ms per token,    27.91 tokens per second)
+slot print_timing: id  0 | task 24893 |       total time =    1473.11 ms /   114 tokens
+slot print_timing: id  0 | task 24893 |    graphs reused =      23946
+slot print_timing: id  0 | task 24893 |   graph reallocs =          0    /     0        (same size) / (changed size)
+slot      release: id  0 | task 24893 | stop processing: n_tokens = 7285, truncated = 0
+srv  update_slots: all slots are idle
+[GIN] 2026/12/12 - 03:49:12 | 200 |    1.52s |       127.0.0.1 | POST     "/api/chat"
+  [exit 0]
+$ /usr/bin/python3 -m pip freeze > '/content/job/out/pip-freeze.txt'
+  [exit 0]

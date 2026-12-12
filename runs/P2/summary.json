@@ -1,0 +1,17 @@
+{
+ "profile": "P2",
+ "changed": "목요일 근무: 사무실 → 재택",
+ "events": 28,
+ "act": 6,
+ "quiet": 22,
+ "hold": 0,
+ "rings": 6,
+ "approval_requests": 3,
+ "draft_status": {
+  "D-E06": "승인",
+  "D-E11": "수정 후 승인",
+  "D-E16": "거절"
+ },
+ "mode": "rules",
+ "data": "data"
+}

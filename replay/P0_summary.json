@@ -1,0 +1,17 @@
+{
+ "profile": "P0",
+ "changed": "기본",
+ "events": 28,
+ "act": 8,
+ "quiet": 20,
+ "hold": 0,
+ "rings": 8,
+ "approval_requests": 4,
+ "draft_status": {
+  "D-E06": "승인",
+  "D-E09": "폐기(상태 반전)",
+  "D-E11": "수정 후 승인",
+  "D-E16": "거절"
+ },
+ "mode": "replay"
+}

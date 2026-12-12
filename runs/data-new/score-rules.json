@@ -1,0 +1,16 @@
+{
+ "P0": {
+  "match": 6,
+  "total": 12,
+  "wrong": [
+   "N01(정답 act, 결과 quiet)",
+   "N02(정답 act, 결과 quiet)",
+   "N04(정답 act, 결과 quiet)",
+   "N05(정답 act, 결과 quiet)",
+   "N09(정답 act, 결과 quiet)",
+   "N10(정답 act, 결과 quiet)"
+  ],
+  "rings": 0,
+  "rings_expected": 6
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "profile": "P1",
+ "changed": "아이 알레르기: 우유 → 없음",
+ "events": 28,
+ "act": 7,
+ "quiet": 21,
+ "hold": 0,
+ "rings": 7,
+ "approval_requests": 3,
+ "draft_status": {
+  "D-E06": "승인",
+  "D-E09": "폐기(상태 반전)",
+  "D-E16": "거절"
+ },
+ "mode": "replay"
+}

@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>조용한 알림장 — 판단 장부</title>
+<link rel="stylesheet" href="assets/qn.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><b>조용한 알림장</b><span>묻지 않아도 알아챈다. 열 번 중 일곱 번은 조용히.</span></div>
+  <div class="note">가상의 한 주(2026-12-14~18) · <code>python3 run.py</code> 재생 결과 그대로</div>
+</header>
+<nav id="tabs" class="tabs"></nav>
+<section id="kpi" class="kpi"></section>
+<section id="strip" class="strip"></section>
+<main class="grid">
+  <section class="col">
+    <h2>한 주 동안 들어온 알림 <small>눌러서 원문과 판단 이유 보기</small></h2>
+    <div id="timeline"></div>
+  </section>
+  <section class="col">
+    <h2>고른 알림 — 원문·판단·도구 호출</h2>
+    <div id="detail" class="card"></div>
+    <h2>하윤이 가방 체크표 <small>금요일 오후 기준, 정정은 취소선</small></h2>
+    <div id="board" class="card"></div>
+    <h2>초안과 승인 <small>밖으로 나가는 일은 정민 씨가 정한다</small></h2>
+    <div id="drafts"></div>
+  </section>
+</main>
+<footer class="foot">모든 인물·학교·학원은 가상입니다. 화면은 실행 기록(runs/)을 그대로 그린 것입니다. · <a href="https://github.com/sesepark/contest-quiet-notebook">소스와 실행 방법</a></footer>
+<script src="runs/web-data.js"></script>
+<script src="assets/qn.js"></script>
+</body>
+</html>

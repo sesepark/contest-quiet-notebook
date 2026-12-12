@@ -1,0 +1,28 @@
+{"id": "E01", "ts": "2026-12-14T07:30", "channel": "e알리미", "sender": "예시초등학교", "title": "12월 셋째 주 급식 안내", "doc": "data/docs/E01.md"}
+{"id": "E02", "ts": "2026-12-14T07:31", "channel": "학교 홈페이지", "sender": "예시초등학교", "title": "12월 셋째 주 급식 안내", "doc": "data/docs/E02.md"}
+{"id": "E03", "ts": "2026-12-14T09:00", "channel": "가정통신문", "sender": "예시초등학교", "title": "1학년 학예회 안내", "doc": "data/docs/E03.md"}
+{"id": "E04", "ts": "2026-12-14T09:05", "channel": "반 단톡", "sender": "1학년 2반 학부모방", "title": "학예회 안내 다시 올려요", "doc": "data/docs/E04.md"}
+{"id": "E05", "ts": "2026-12-14T12:40", "channel": "반 단톡", "sender": "1학년 2반 학부모방", "title": "잡담", "doc": "data/docs/E05.md"}
+{"id": "E06", "ts": "2026-12-14T15:00", "channel": "가정통신문", "sender": "예시초등학교", "title": "겨울방학 돌봄교실 신청 안내", "doc": "data/docs/E06.md"}
+{"id": "E07", "ts": "2026-12-14T18:20", "channel": "문자", "sender": "가나영어학원", "title": "(광고) 겨울 특강", "doc": "data/docs/E07.md"}
+{"id": "E08", "ts": "2026-12-15T08:00", "channel": "e알리미", "sender": "예시초등학교", "title": "[재안내] 돌봄교실 신청 회신", "doc": "data/docs/E08.md"}
+{"id": "E09", "ts": "2026-12-15T10:00", "channel": "문자", "sender": "하늘피아노", "title": "휴원 안내", "doc": "data/docs/E09.md"}
+{"id": "E10", "ts": "2026-12-15T10:01", "channel": "문자", "sender": "하늘피아노", "title": "휴원 안내", "doc": "data/docs/E10.md"}
+{"id": "E11", "ts": "2026-12-15T13:00", "channel": "e알리미", "sender": "예시초등학교", "title": "급식 식단 변경 안내", "doc": "data/docs/E11.md"}
+{"id": "E12", "ts": "2026-12-15T16:00", "channel": "문자", "sender": "다온몰", "title": "배송 완료", "doc": "data/docs/E12.md"}
+{"id": "E13", "ts": "2026-12-15T21:00", "channel": "반 단톡", "sender": "1학년 2반 학부모방", "title": "잡담", "doc": "data/docs/E13.md"}
+{"id": "E14", "ts": "2026-12-16T09:00", "channel": "가정통신문", "sender": "예시초등학교", "title": "[정정] 1학년 학예회 안내", "doc": "data/docs/E14.md"}
+{"id": "E15", "ts": "2026-12-16T09:02", "channel": "반 단톡", "sender": "1학년 2반 학부모방", "title": "정정 공지 공유", "doc": "data/docs/E15.md"}
+{"id": "E16", "ts": "2026-12-16T11:00", "channel": "문자", "sender": "하늘피아노", "title": "1월 등록 확인", "doc": "data/docs/E16.md"}
+{"id": "E17", "ts": "2026-12-16T14:00", "channel": "학교 홈페이지", "sender": "예시초등학교", "title": "3학년 현장체험학습 안내", "doc": "data/docs/E17.md"}
+{"id": "E18", "ts": "2026-12-16T18:00", "channel": "문자", "sender": "하늘피아노", "title": "정상 수업 안내", "doc": "data/docs/E18.md"}
+{"id": "E19", "ts": "2026-12-16T20:00", "channel": "예약 점검", "sender": "조용한 알림장", "title": "저녁 점검", "doc": "data/docs/E19.md"}
+{"id": "E20", "ts": "2026-12-17T08:30", "channel": "반 단톡", "sender": "1학년 2반 학부모방", "title": "잡담", "doc": "data/docs/E20.md"}
+{"id": "E21", "ts": "2026-12-17T09:00", "channel": "가정통신문", "sender": "예시초등학교", "title": "독감 예방 수칙 안내", "doc": "data/docs/E21.md"}
+{"id": "E22", "ts": "2026-12-17T12:00", "channel": "e알리미", "sender": "예시초등학교", "title": "돌봄교실 신청 접수 완료", "doc": "data/docs/E22.md"}
+{"id": "E23", "ts": "2026-12-17T15:30", "channel": "문자", "sender": "라온수학", "title": "(광고) 방학 특강", "doc": "data/docs/E23.md"}
+{"id": "E24", "ts": "2026-12-17T20:00", "channel": "예약 점검", "sender": "조용한 알림장", "title": "저녁 점검", "doc": "data/docs/E24.md"}
+{"id": "E25", "ts": "2026-12-18T07:00", "channel": "예약 점검", "sender": "조용한 알림장", "title": "당일 아침 점검", "doc": "data/docs/E25.md"}
+{"id": "E26", "ts": "2026-12-18T09:00", "channel": "문자", "sender": "하늘피아노", "title": "1월 등록 재안내", "doc": "data/docs/E26.md"}
+{"id": "E27", "ts": "2026-12-18T10:00", "channel": "문자", "sender": "다다영어캠프", "title": "(광고) 설명회", "doc": "data/docs/E27.md"}
+{"id": "E28", "ts": "2026-12-18T13:00", "channel": "반 단톡", "sender": "1학년 2반 학부모방", "title": "사진 공유", "doc": "data/docs/E28.md"}

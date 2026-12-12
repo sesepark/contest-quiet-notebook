@@ -1,0 +1,143 @@
+{
+ "board": {
+  "events": {
+   "1학년 학예회": {
+    "date": "2026-12-18",
+    "time": "10:30",
+    "place": "본관 3층 시청각실",
+    "items": [
+     "흰색 티셔츠(무늬 없는 것)"
+    ],
+    "src": "data/docs/E14.md",
+    "history": [
+     {
+      "field": "time",
+      "old": "10:00",
+      "new": "10:30",
+      "src": "E14"
+     },
+     {
+      "field": "place",
+      "old": "본관 1층 강당",
+      "new": "본관 3층 시청각실",
+      "src": "E14"
+     }
+    ],
+    "morning_note": true
+   }
+  },
+  "items": {
+   "흰색 티셔츠(무늬 없는 것)": {
+    "for": "1학년 학예회",
+    "date": "2026-12-18",
+    "status": "준비됨",
+    "src": "data/docs/E12.md",
+    "history": []
+   }
+  },
+  "tasks": {
+   "겨울방학 돌봄교실 신청": {
+    "due": "2026-12-16",
+    "status": "접수 완료",
+    "src": "data/docs/E06.md",
+    "draft": "D-E06",
+    "topic": "돌봄교실",
+    "history": []
+   }
+  },
+  "classes": {
+   "피아노 2026-12-17": {
+    "status": "정상 수업",
+    "time": "15:00~16:00",
+    "src": "data/docs/E18.md",
+    "history": []
+   }
+  },
+  "lunch": {
+   "2026-12-17": {
+    "후식": "우유푸딩",
+    "이전": "귤",
+    "src": "data/docs/E11.md"
+   }
+  }
+ },
+ "memory": [
+  {
+   "key": "피아노 1월 등록",
+   "value": "1월은 방학이라 쉰다",
+   "src": "U3"
+  }
+ ],
+ "drafts": {
+  "D-E06": {
+   "id": "D-E06",
+   "kind": "신청서",
+   "to": "예시초등학교(e알리미 회신)",
+   "text": "[겨울방학 돌봄교실 신청 신청서 초안]\n학생 이름: 하윤\n학년·반: 1학년 2반\n희망 시간: 08:30~17:00 (운영 시간 전체 — 부모 모두 출근)\n귀가 방법: 보호자 마중 (확인 필요)\n근거: data/docs/E06.md 5·6·7행",
+   "src": "data/docs/E06.md",
+   "evidence": [
+    {
+     "doc": "data/docs/E06.md",
+     "line": 5,
+     "quote": "대상: 1~2학년 맞벌이·한부모 가정"
+    },
+    {
+     "doc": "data/docs/E06.md",
+     "line": 6,
+     "quote": "운영: 2027년 1월 5일 ~ 2월 5일, 평일 08:30~17:00"
+    },
+    {
+     "doc": "data/docs/E06.md",
+     "line": 7,
+     "quote": "신청 기한: 2026년 12월 16일(수)까지 e알리미 회신"
+    }
+   ],
+   "status": "승인",
+   "approval_tool": "submit_form"
+  },
+  "D-E09": {
+   "id": "D-E09",
+   "kind": "문자",
+   "to": "할머니",
+   "text": "어머니, 12월 17일(목) 하윤이 피아노가 쉬어서 15:00~18:00에 봐 주실 수 있을까요?",
+   "src": "data/docs/E09.md",
+   "evidence": [
+    {
+     "doc": "data/docs/E09.md",
+     "line": 4,
+     "quote": "[하늘피아노] 12월 17일(목)은 원장 연수로 휴원합니다."
+    }
+   ],
+   "status": "폐기(상태 반전)",
+   "approval_tool": "send_message",
+   "cancelled_by": "E18"
+  },
+  "D-E16": {
+   "id": "D-E16",
+   "kind": "문자",
+   "to": "하늘피아노",
+   "text": "안녕하세요, 하윤이 엄마입니다. 1월에도 화·목 15:00~16:00 수업 이어서 등록하겠습니다.",
+   "src": "data/docs/E16.md",
+   "evidence": [
+    {
+     "doc": "data/docs/E16.md",
+     "line": 4,
+     "quote": "[하늘피아노] 1월 수강 등록 여부를 12월 19일(토)까지 회신 부탁드립니다."
+    }
+   ],
+   "status": "거절",
+   "approval_tool": "send_message",
+   "reject_note": "1월은 방학이라 쉰다"
+  }
+ },
+ "outbox": [
+  {
+   "tool": "submit_form",
+   "draft": "D-E06",
+   "to": "예시초등학교(e알리미 회신)",
+   "text": "[겨울방학 돌봄교실 신청 신청서 초안]\n학생 이름: 하윤\n학년·반: 1학년 2반\n희망 시간: 08:30~17:00 (운영 시간 전체 — 부모 모두 출근)\n귀가 방법: 보호자 마중 (확인 필요)\n근거: data/docs/E06.md 5·6·7행",
+   "decided_by": "U1",
+   "sent": "시연: 실제로 보내지 않고 기록만"
+  }
+ ]
+}

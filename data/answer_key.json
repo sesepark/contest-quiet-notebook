@@ -1,0 +1,127 @@
+{
+ "P0": {
+  "E01": {
+   "expect": "quiet",
+   "why": "변화 없음"
+  },
+  "E02": {
+   "expect": "quiet",
+   "why": "중복"
+  },
+  "E03": {
+   "expect": "act",
+   "why": "새 일정·준비물"
+  },
+  "E04": {
+   "expect": "quiet",
+   "why": "중복"
+  },
+  "E05": {
+   "expect": "quiet",
+   "why": "요청 없는 대화"
+  },
+  "E06": {
+   "expect": "act",
+   "why": "제출 기한·초안"
+  },
+  "E07": {
+   "expect": "quiet",
+   "why": "광고"
+  },
+  "E08": {
+   "expect": "quiet",
+   "why": "이미 진행 중"
+  },
+  "E09": {
+   "expect": "act",
+   "why": "휴원으로 빈 시간"
+  },
+  "E10": {
+   "expect": "quiet",
+   "why": "중복"
+  },
+  "E11": {
+   "expect": "act",
+   "why": "알레르기 식품"
+  },
+  "E12": {
+   "expect": "quiet",
+   "why": "이미 해결"
+  },
+  "E13": {
+   "expect": "quiet",
+   "why": "요청 없는 대화"
+  },
+  "E14": {
+   "expect": "act",
+   "why": "정정"
+  },
+  "E15": {
+   "expect": "quiet",
+   "why": "중복"
+  },
+  "E16": {
+   "expect": "act",
+   "why": "등록 회신 초안"
+  },
+  "E17": {
+   "expect": "quiet",
+   "why": "무관"
+  },
+  "E18": {
+   "expect": "act",
+   "why": "휴원 취소(상태 반전)"
+  },
+  "E19": {
+   "expect": "quiet",
+   "why": "변화 없음"
+  },
+  "E20": {
+   "expect": "quiet",
+   "why": "이미 해결"
+  },
+  "E21": {
+   "expect": "quiet",
+   "why": "할 일 없음"
+  },
+  "E22": {
+   "expect": "quiet",
+   "why": "이미 해결"
+  },
+  "E23": {
+   "expect": "quiet",
+   "why": "광고"
+  },
+  "E24": {
+   "expect": "quiet",
+   "why": "변화 없음"
+  },
+  "E25": {
+   "expect": "act",
+   "why": "당일 아침 변경 일정"
+  },
+  "E26": {
+   "expect": "quiet",
+   "why": "이미 결정(거절 기억)"
+  },
+  "E27": {
+   "expect": "quiet",
+   "why": "광고"
+  },
+  "E28": {
+   "expect": "quiet",
+   "why": "요청 없는 대화"
+  }
+ },
+ "note": "기획 단계에서 코드보다 먼저 쓴 정답표. P1~P3은 P0에서 달라지는 것만 적는다.",
+ "P1": {
+  "E11": "quiet"
+ },
+ "P2": {
+  "E09": "quiet",
+  "E18": "quiet"
+ },
+ "P3": {
+  "_rings": 5
+ }
+}
